@@ -25,7 +25,7 @@ src/cofre/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/Cofrinho.git
+   git clone https://github.com/lucasfcupertino/Cofrinho.git
    ```
 2. Compile os arquivos Java:
    ```bash
